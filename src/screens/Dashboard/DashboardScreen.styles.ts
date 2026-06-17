@@ -1,0 +1,236 @@
+import { StyleSheet } from 'react-native';
+import { colors, radius, shadow, spacing } from '@/theme';
+
+export default StyleSheet.create({
+  root: { flex: 1, backgroundColor: colors.background },
+  scroll: { paddingHorizontal: 20, paddingTop: 8, gap: 18 },
+
+  // Header
+  headerRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingTop: 8,
+  },
+  greetSmall: {
+    fontSize: 13,
+    fontWeight: '600',
+    color: colors.textMuted,
+    marginBottom: 2,
+  },
+  greetName: {
+    fontSize: 28,
+    fontWeight: '900',
+    color: colors.textPrimary,
+    letterSpacing: -0.5,
+  },
+  avatarBtn: {
+    width: 56,
+    height: 56,
+    borderRadius: 28,
+    backgroundColor: colors.primaryLight,
+    borderWidth: 2.5,
+    borderColor: colors.border,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+
+  // XP Banner
+  xpBanner: {
+    backgroundColor: colors.primary,
+    borderRadius: radius.xl,
+    borderBottomWidth: 4,
+    borderBottomColor: colors.primaryDark,
+    padding: 18,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 16,
+    ...shadow.card,
+  },
+  xpLabel: {
+    fontSize: 11,
+    fontWeight: '700',
+    color: colors.textWhiteMuted,
+    letterSpacing: 0.5,
+    textTransform: 'uppercase',
+  },
+  xpValue: {
+    fontSize: 24,
+    fontWeight: '900',
+    color: colors.textWhite,
+    letterSpacing: -0.5,
+  },
+  xpRight: { flex: 1, gap: 8 },
+  xpSubLabel: {
+    fontSize: 12,
+    color: 'rgba(255,255,255,0.85)',
+    fontWeight: '500',
+  },
+
+  // Stats
+  statsRow: { flexDirection: 'row', gap: 10 },
+  statCard: {
+    flex: 1,
+    borderRadius: radius.lg,
+    borderWidth: 2,
+    paddingVertical: 14,
+    paddingHorizontal: 8,
+    alignItems: 'center',
+    gap: 4,
+  },
+  statEmoji: { fontSize: 24 },
+  statValue: { fontSize: 18, fontWeight: '900', letterSpacing: -0.3 },
+  statLabel: {
+    fontSize: 11,
+    fontWeight: '700',
+    textTransform: 'uppercase',
+    letterSpacing: 0.3,
+  },
+
+  // Buttons / pills
+  addCourseBtn: {
+    backgroundColor: colors.primaryLight,
+    borderRadius: radius.full,
+    borderWidth: 2,
+    borderColor: colors.border,
+    paddingHorizontal: 14,
+    paddingVertical: 5,
+  },
+  addCourseBtnText: { fontSize: 13, fontWeight: '700', color: colors.primary },
+  questResetPill: {
+    backgroundColor: colors.primaryLight,
+    borderRadius: radius.full,
+    borderWidth: 1.5,
+    borderColor: colors.border,
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+  },
+  questResetText: {
+    fontSize: 11,
+    color: colors.textSecondary,
+    fontWeight: '700',
+  },
+
+  // Course cards
+  courseList: { gap: 10 },
+  courseCard: {
+    backgroundColor: colors.card,
+    borderRadius: radius.xl,
+    borderWidth: 2,
+    borderColor: colors.border,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    overflow: 'hidden',
+    paddingRight: 14,
+    paddingVertical: 14,
+    ...shadow.card,
+  },
+  courseStripe: { width: 4, alignSelf: 'stretch', borderRadius: 4 },
+  courseIconWrap: {
+    width: 48,
+    height: 48,
+    borderRadius: radius.md,
+    backgroundColor: colors.primaryLight,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  courseIcon: { fontSize: 28 },
+  courseInfo: { flex: 1, gap: 5 },
+  courseTitleRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
+  courseTitle: {
+    fontSize: 14,
+    fontWeight: '700',
+    color: colors.textPrimary,
+    flex: 1,
+  },
+  doneBadge: { fontSize: 11, fontWeight: '800', color: colors.successDark },
+  progressLabel: { fontSize: 11, color: colors.textMuted, fontWeight: '600' },
+  goBtn: {
+    backgroundColor: colors.primary,
+    borderRadius: radius.md,
+    borderBottomWidth: 3,
+    borderBottomColor: colors.primaryDark,
+    paddingVertical: 8,
+    paddingHorizontal: 13,
+  },
+  goBtnDone: {
+    backgroundColor: colors.border,
+    borderBottomColor: colors.borderStrong,
+  },
+  goBtnText: { fontSize: 13, fontWeight: '800', color: colors.textWhite },
+  goBtnTextDone: { color: colors.textMuted },
+
+  // Empty state
+  emptyCard: {
+    backgroundColor: colors.card,
+    borderRadius: radius.xl,
+    borderWidth: 2,
+    borderStyle: 'dashed' as const,
+    borderColor: colors.borderStrong,
+    padding: 20,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 16,
+    ...shadow.card,
+  },
+  emptyEmoji: { fontSize: 44 },
+  emptyText: { flex: 1 },
+  emptyTitle: {
+    fontSize: 15,
+    fontWeight: '800',
+    color: colors.textPrimary,
+    marginBottom: 3,
+  },
+  emptySub: { fontSize: 13, color: colors.textMuted, fontWeight: '500' },
+
+  // Quests
+  questCard: {
+    backgroundColor: colors.card,
+    borderRadius: radius.xl,
+    borderWidth: 2,
+    borderColor: colors.border,
+    overflow: 'hidden',
+    ...shadow.card,
+  },
+  allDoneBanner: {
+    backgroundColor: colors.successLight,
+    paddingHorizontal: 16,
+    paddingVertical: 10,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.success + '30',
+  },
+  allDoneText: {
+    fontSize: 13,
+    fontWeight: '700',
+    color: colors.successDark,
+    textAlign: 'center',
+  },
+  questRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    padding: spacing.md,
+  },
+  questRowDone: { backgroundColor: colors.successLight + '60' },
+  questDivider: { borderTopWidth: 1, borderTopColor: colors.background },
+  questIconBox: {
+    width: 40,
+    height: 40,
+    borderRadius: radius.md,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  questBody: { flex: 1, gap: 7 },
+  questTitle: { fontSize: 13, fontWeight: '600', color: colors.textPrimary },
+  questTitleDone: {
+    color: colors.textMuted,
+    textDecorationLine: 'line-through' as const,
+  },
+  questCount: {
+    fontSize: 13,
+    fontWeight: '800',
+    minWidth: 36,
+    textAlign: 'right',
+  },
+});

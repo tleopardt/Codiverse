@@ -1,0 +1,4 @@
+{"_e":"root:init","_t":1781502909555,"format":"v0-jsonl","version":"56.1.15"}
+{"_e":"devserver:start","_t":1781502909562,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1781502909782,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1781502910195,"atlas":false,"workers":7,"host":"::","port":8081}

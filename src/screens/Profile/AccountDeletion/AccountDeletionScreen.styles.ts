@@ -1,0 +1,122 @@
+import { StyleSheet } from 'react-native';
+import { colors, radius, shadow, spacing } from '@/theme';
+
+export default StyleSheet.create({
+  root: { flex: 1, backgroundColor: colors.background },
+  backWrap: { paddingHorizontal: 20, paddingVertical: 4 },
+  content: {
+    flex: 1,
+    paddingHorizontal: 20,
+    gap: 16,
+    justifyContent: 'center',
+  },
+
+  warningCard: {
+    backgroundColor: colors.dangerLight,
+    borderRadius: radius.xl,
+    borderWidth: 2.5,
+    borderColor: colors.dangerBorder,
+    borderBottomWidth: 4,
+    borderBottomColor: colors.dangerMid,
+    padding: 24,
+    alignItems: 'center',
+    gap: 12,
+    ...shadow.float,
+  },
+  warningIconWrap: {
+    width: 88,
+    height: 88,
+    borderRadius: 44,
+    backgroundColor: '#FEE2E2',
+    borderWidth: 3,
+    borderColor: colors.dangerBorder,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  warningTitle: {
+    fontSize: 26,
+    fontWeight: '900',
+    color: colors.danger,
+    textAlign: 'center',
+    letterSpacing: -0.3,
+  },
+  warningBody: {
+    fontSize: 14,
+    color: colors.dangerDark,
+    textAlign: 'center',
+    lineHeight: 22,
+    fontWeight: '500',
+  },
+
+  lossCard: {
+    backgroundColor: colors.card,
+    borderRadius: radius.xl,
+    borderWidth: 2.5,
+    borderColor: colors.border,
+    padding: 18,
+    gap: 10,
+    ...shadow.card,
+  },
+  lossTitle: {
+    fontSize: 13,
+    fontWeight: '800',
+    color: colors.textSecondary,
+    textTransform: 'uppercase' as const,
+    letterSpacing: 0.5,
+    marginBottom: 4,
+  },
+  lossRow: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  lossIconWrap: {
+    width: 34,
+    height: 34,
+    borderRadius: 17,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  lossText: { fontSize: 14, fontWeight: '600', color: colors.textPrimary },
+
+  confirmBlock: { gap: 8 },
+  confirmLabel: {
+    fontSize: 14,
+    color: colors.textSecondary,
+    fontWeight: '500',
+  },
+  confirmKeyword: {
+    fontWeight: '900',
+    color: colors.danger,
+    fontFamily: 'Courier New',
+  },
+  confirmInput: {
+    backgroundColor: colors.card,
+    borderRadius: radius.md,
+    borderWidth: 2.5,
+    borderColor: colors.border,
+    paddingHorizontal: 16,
+    paddingVertical: 14,
+    fontSize: 15,
+    color: colors.textPrimary,
+    textAlign: 'center',
+    letterSpacing: 6,
+    fontWeight: '800',
+  },
+  confirmInputValid: {
+    borderColor: colors.danger,
+    backgroundColor: colors.dangerLight,
+    color: colors.danger,
+  },
+
+  deleteBtn: {
+    backgroundColor: colors.danger,
+    borderRadius: radius.xl,
+    borderBottomWidth: 4,
+    borderBottomColor: colors.dangerDark,
+    paddingVertical: 18,
+    alignItems: 'center',
+    ...shadow.button,
+  },
+  deleteBtnDisabled: { opacity: 0.4 },
+  deleteBtnText: { fontSize: 16, fontWeight: '900', color: colors.textWhite },
+
+  cancelBtn: { paddingVertical: 14, alignItems: 'center' },
+  cancelBtnText: { fontSize: 15, fontWeight: '700', color: colors.primary },
+});

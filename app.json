@@ -1,4 +1,21 @@
 {
-  "name": "Codiverse",
-  "displayName": "Codiverse"
+  "expo": {
+    "name": "Codiverse",
+    "slug": "codiverse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.codiverse.app"
+    },
+    "android": {
+      "package": "com.codiverse.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#6C63FF"
+      }
+    },
+    "plugins": []
+  }
 }

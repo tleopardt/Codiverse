@@ -1,0 +1,141 @@
+import { StyleSheet } from 'react-native';
+import { colors, radius, typography } from '@/theme';
+
+export default StyleSheet.create({
+  root: { flex: 1, overflow: 'hidden' as const },
+
+  circle1: {
+    position: 'absolute',
+    width: 320,
+    height: 320,
+    borderRadius: 160,
+    backgroundColor: 'rgba(255,255,255,0.09)',
+    top: -100,
+    right: -80,
+  },
+  circle2: {
+    position: 'absolute',
+    width: 200,
+    height: 200,
+    borderRadius: 100,
+    backgroundColor: 'rgba(255,255,255,0.07)',
+    bottom: 180,
+    left: -60,
+  },
+
+  skipBtn: {
+    position: 'absolute',
+    top: 56,
+    right: 24,
+    zIndex: 10,
+    backgroundColor: 'rgba(255,255,255,0.2)',
+    borderRadius: radius.full,
+    paddingHorizontal: 16,
+    paddingVertical: 7,
+  },
+  skipText: { ...typography.label, color: colors.textWhite, fontSize: 13 },
+
+  slide: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: 36,
+    paddingBottom: 160,
+    gap: 20,
+  },
+
+  tag: {
+    borderRadius: radius.full,
+    paddingHorizontal: 16,
+    paddingVertical: 6,
+    borderWidth: 1,
+    borderColor: 'rgba(255,255,255,0.35)',
+    marginBottom: 4,
+  },
+  tagText: {
+    fontSize: 12,
+    fontWeight: '800',
+    color: colors.textWhite,
+    letterSpacing: 1,
+    textTransform: 'uppercase' as const,
+  },
+
+  iconWrap: {
+    width: 170,
+    height: 170,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  iconRing: {
+    position: 'absolute',
+    width: 170,
+    height: 170,
+    borderRadius: 85,
+    borderWidth: 2.5,
+    borderColor: 'rgba(255,255,255,0.3)',
+    backgroundColor: 'rgba(255,255,255,0.12)',
+  },
+  icon: { fontSize: 90, zIndex: 1 },
+  title: {
+    fontSize: 40,
+    fontWeight: '900',
+    color: colors.textWhite,
+    textAlign: 'center',
+    letterSpacing: -1.5,
+    lineHeight: 46,
+  },
+  body: {
+    fontSize: 16,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.88)',
+    textAlign: 'center',
+    lineHeight: 26,
+  },
+
+  dock: {
+    position: 'absolute',
+    bottom: 0,
+    left: 0,
+    right: 0,
+    backgroundColor: colors.card,
+    borderTopLeftRadius: 36,
+    borderTopRightRadius: 36,
+    paddingHorizontal: 28,
+    paddingTop: 28,
+    gap: 16,
+    alignItems: 'center',
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: -4 },
+    shadowOpacity: 0.08,
+    shadowRadius: 20,
+    elevation: 16,
+  },
+
+  dotsRow: { flexDirection: 'row', gap: 6, alignItems: 'center' },
+  dot: { height: 8, borderRadius: 4 },
+  counter: {
+    fontSize: 12,
+    fontWeight: '600',
+    color: '#9CA3AF',
+    letterSpacing: 0.5,
+  },
+
+  btn: {
+    width: '100%',
+    borderRadius: radius.xl,
+    borderBottomWidth: 5,
+    overflow: 'hidden' as const,
+    shadowColor: colors.primaryDark,
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.3,
+    shadowRadius: 10,
+    elevation: 6,
+  },
+  btnInner: { paddingVertical: 19, alignItems: 'center' },
+  btnText: {
+    fontSize: 18,
+    fontWeight: '900',
+    color: colors.textWhite,
+    letterSpacing: -0.3,
+  },
+});
